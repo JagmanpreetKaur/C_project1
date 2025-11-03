@@ -24,6 +24,7 @@ int main(){
         else{
             printf("Enter a valid number");
         }
+        no_of_guesses ++;
     
     }
         while(guessed!=randomNumber);
@@ -32,4 +33,5 @@ int main(){
      
     // printf("Random Number: %d\n", randomNumber);
     return 0;
+
 }
